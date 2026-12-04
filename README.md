@@ -24,6 +24,12 @@ JavaScript (minimal) – Enables interactive behaviors, such as flipping flashca
 
 Google Gemini API – Generates AI-based summaries and MCQs.
 
+How to Run
+1. pip install -r requirements.txt
+2. Copy .env.example to .env and put your Gemini API key in it.
+3. Create the database: sqlite3 flashcards.db < schema.sql
+4. flask run
+
 How It Works
 After registration and login, users are taken to a unified dashboard with two main sections:
 
